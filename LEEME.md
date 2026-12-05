@@ -15,4 +15,5 @@ Generar la propuesta desde la etapa Propuesta. PDF e impresión utilizan el mism
 ## Contenido de entrega
 El paquete contiene la web en la raíz, `pruebas/` con las pruebas y `evidencias/` con el PDF del caso base y la verificación. Para usar GitHub Pages basta la web de la raíz; las carpetas de evidencia no intervienen en el cálculo. La aplicación funciona sin conexión para calcular y generar PDF; mapas base y enlaces externos requieren Internet.
 
-La publicación está pausada por instrucción del estudiante. Verificación en incógnito y otro dispositivo: no se certifican como realizadas. Las instrucciones originales exigen ambas sobre la URL final.
+Publicada en https://diegoram18.github.io/solarix-te1020/
+Repositorio: https://github.com/DiegoRam18/solarix-te1020 Verificación en incógnito y otro dispositivo: no se certifican como realizadas. Las instrucciones originales exigen ambas sobre la URL final.
