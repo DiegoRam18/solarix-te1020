@@ -17,3 +17,9 @@ El paquete contiene la web en la raíz, `pruebas/` con las pruebas y `evidencias
 
 Publicada en https://diegoram18.github.io/solarix-te1020/
 Repositorio: https://github.com/DiegoRam18/solarix-te1020 Verificación en incógnito y otro dispositivo: no se certifican como realizadas. Las instrucciones originales exigen ambas sobre la URL final.
+
+## Navegación
+- `index.html`: portada y presentación.
+- `solar.html`: estudio solar por etapas y propuesta PDF.
+- `atlas.html`: cinco módulos del Atlas eléctrico.
+Los enlaces antiguos a secciones del inicio se redirigen a su nueva ubicación.
